@@ -2,6 +2,8 @@
 
 A small desktop app that saves one folder (or one file) of a GitHub repository as a ZIP, without cloning the whole repository. It is for anyone who wants part of a repository and does not want to use Git.
 
+![The window while it downloads a folder](docs/screenshots/window.png)
+
 ## Requirements
 
 - Python 3.9 or newer with Tkinter.
